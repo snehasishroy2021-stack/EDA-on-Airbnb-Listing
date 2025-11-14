@@ -1,0 +1,6 @@
+id,name,host_id,host_name,price,minimum_nights,availability_365,neighbourhood,room_type
+1,Cozy Room,101,Amit,1500,2,200,Kolkata,Private room
+2,Modern Apartment,102,Rahul,2500,3,150,Delhi,Entire home
+3,Beach House,103,Sameer,4000,1,300,Goa,Entire home
+4,City Studio,104,Arjun,1800,2,250,Mumbai,Private room
+5,Mountain Cabin,105,Vikram,3500,4,100,Manali,Entire home
